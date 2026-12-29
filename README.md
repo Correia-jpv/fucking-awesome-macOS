@@ -178,6 +178,7 @@
 - [OpenEmu](http://openemu.org/) - Multiple Video Game System. [![Open-Source Software][OSS Icon]](https://github.com/OpenEmu/OpenEmu) ![Freeware][Freeware Icon]
 - [Screentendo](http://aaronrandall.com/blog/screentendo/) - Turn your screen into a playable level of Mario. [![Open-Source Software][OSS Icon]](https://github.com/AaronRandall/Screentendo) ![Freeware][Freeware Icon]
 - [Stockfish](http://stockfishchess.org/mac/) - Beautiful, powerful chess application. [![Open-Source Software][OSS Icon]](https://github.com/daylen/stockfish-mac) ![Freeware][Freeware Icon]
+- [SWizardNeo](https://swizardneo.31tu.com/) - Nintendo Switch file transfer and game installer for macOS (MTP, DBIbackend, FTP, Hekate USB), 14 languages. [![Open-Source Software][OSS Icon]](https://github.com/SSStingg/SWizardNeo) ![Freeware][Freeware Icon]
 
 
 ### Graphics
